@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:harish.lord1205@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-harish.lord1205%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/GMAIL-EMAIL_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://github.com/Harishcreator123">
     <img src="https://img.shields.io/badge/GITHUB-Harishcreator123-181717?style=for-the-badge&logo=github&logoColor=00f0ff" alt="GitHub" />
@@ -19,7 +19,7 @@
 </p>
 
 <div align="center">
-  <img src="./assets/dashboard.svg" alt="System Diagnostics and Tech Stack" width="100%" />
+  <img src="./assets/Harishcreator123/assets/dashboard.svg" alt="System Diagnostics and Tech Stack" width="100%" />
 </div>
 
 <h3 align="center">⚡ SELECTED PROJECTS ⚡</h3>
@@ -28,17 +28,17 @@
   <tr>
     <td width="33.3%">
       <a href="https://github.com/Harishcreator123">
-        <img src="./assets/card-mindgrid.svg" alt="MindGrid Puzzle Game" width="100%" />
+        <img src="./assets/Harishcreator123/assets/card-mindgrid.svg" alt="MindGrid Puzzle Game" width="100%" />
       </a>
     </td>
     <td width="33.3%">
       <a href="https://mcx-trading-ai.vercel.app">
-        <img src="./assets/card-mcx.svg" alt="MCX Trading AI" width="100%" />
+        <img src="./assets/Harishcreator123/assets/card-mcx.svg" alt="MCX Trading AI" width="100%" />
       </a>
     </td>
     <td width="33.3%">
       <a href="https://github.com/Harishcreator123">
-        <img src="./assets/card-audio.svg" alt="Live Audio AI Assistant" width="100%" />
+        <img src="./assets/Harishcreator123/assets/card-audio.svg" alt="Live Audio AI Assistant" width="100%" />
       </a>
     </td>
   </tr>
