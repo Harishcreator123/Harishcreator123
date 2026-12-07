@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 245" width="100%">
+  <rect x="4" y="4" width="372" height="237" rx="14" fill="#0b1120" stroke="#a855f7" stroke-width="1.5" />
+  <text x="22" y="34" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">MCX Trading AI // Live</text>
+
+  <rect x="22" y="48" width="336" height="135" rx="8" fill="#060913" stroke="#1e293b" stroke-width="1" />
+  <line x1="35" y1="150" x2="345" y2="150" stroke="#1e293b" stroke-width="1" />
+  <line x1="35" y1="115" x2="345" y2="115" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <line x1="35" y1="80" x2="345" y2="80" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4" />
+  <polyline points="42,142 85,126 125,134 170,98 215,108 260,72 305,82 338,60" fill="none" stroke="#00f0ff" stroke-width="2.5" />
+  <polyline points="42,148 85,138 125,142 170,118 215,122 260,95 305,102 338,85" fill="none" stroke="#c084fc" stroke-width="1.8" opacity="0.8" />
+  <circle cx="338" cy="60" r="4.5" fill="#4ade80" />
+  <text x="44" y="68" font-family="Consolas, monospace" font-size="11" fill="#4ade80">MCX • SMARTAPI TERMINAL ↗</text>
+
+  <rect x="22" y="198" width="90" height="24" rx="12" fill="#0f293a" stroke="#38bdf8" stroke-width="1" />
+  <text x="67" y="214" text-anchor="middle" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="11.5" fill="#38bdf8">React / Vite</text>
+  <rect x="120" y="198" width="76" height="24" rx="12" fill="#0d2b26" stroke="#4ade80" stroke-width="1" />
+  <text x="158" y="214" text-anchor="middle" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="11.5" fill="#4ade80">FastAPI</text>
+  <rect x="204" y="198" width="92" height="24" rx="12" fill="#27173a" stroke="#c084fc" stroke-width="1" />
+  <text x="250" y="214" text-anchor="middle" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="11.5" fill="#c084fc">Angel One</text>
+</svg>
